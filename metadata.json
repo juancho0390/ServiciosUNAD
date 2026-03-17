@@ -1,0 +1,5 @@
+{
+  "name": "Sistema de Socializacion de Procesos Academicos UNAD",
+  "description": "Aplicación web para la socialización de procesos académicos de la UNAD, incluyendo homologaciones, opciones de grado y componentes prácticos, con tests de conocimiento.",
+  "requestFramePermissions": []
+}
